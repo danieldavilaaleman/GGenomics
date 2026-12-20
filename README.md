@@ -69,3 +69,5 @@ apptainer run --no-home   --bind /home/franciscodaniel.davi/GGenomics/   /home/f
 ```
 apptainer run --no-home --bind /home/franciscodaniel.davi/GGenomics/   /home/franciscodaniel.davi/GGenomics/singleM.sif   summarise --input-otu-tables results/singleM/*.otu_table.tsv --output-otu-table results/singleM/combined_otu_table.csv
 ```
+
+## For annotation - I used eggnog-mapper
