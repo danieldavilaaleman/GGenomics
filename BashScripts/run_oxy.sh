@@ -17,10 +17,10 @@ do
 name=$(basename -s _clean_R1.fastq.gz $sample)
 echo "Running OXYMETAG in $name"
 ### EXTRACT ###
-#echo "Running EXTRACT in sample $name"
-#oxymetag extract -R1 $WORKDIR/results/fastp/${name}_clean_R1.fastq.gz \
-#-R2 $WORKDIR/results/fastp/${name}_clean_R2.fastq.gz \
-#-o ${name}.BactReads -t 12 --kraken-db /work/ebg_lab/referenceDatabases/kraken2_standard_16G_20261022
+echo "Running EXTRACT in sample $name"
+oxymetag extract -R1 $WORKDIR/results/fastp/${name}_clean_R1.fastq.gz \
+-R2 $WORKDIR/results/fastp/${name}_clean_R2.fastq.gz \
+-o ${name}.BactReads -t 12 --kraken-db /work/ebg_lab/referenceDatabases/kraken2_standard_16G_20261022
 ### PROFILE ###
 echo "Running PROFILE in sample $name"
 oxymetag profile -i /scratch/52093287/${name}.BactReads -o ${name}.diamond_output -m diamond -t 8
